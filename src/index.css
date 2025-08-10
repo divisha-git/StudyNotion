@@ -1,0 +1,50 @@
+/* Dark Theme Variables */
+:root {
+  --bg-color: #0d1117;
+  --card-color: #161b22;
+  --text-color: #f0f6fc;
+  --accent-color: #facc15; /* Yellow */
+  --muted-text: #8b949e;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+/* Utility classes */
+.btn {
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-accent {
+  background-color: var(--accent-color);
+  color: #000;
+}
+
+.btn-dark {
+  background-color: var(--card-color);
+  color: var(--text-color);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
